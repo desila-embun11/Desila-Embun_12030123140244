@@ -1,0 +1,5 @@
+{
+  "name": "AuditGuard AI",
+  "description": "A Continuous Auditing (CA) and Continuous Control Monitoring (CCM) dashboard for inventory and fixed assets, utilizing AI for anomaly detection and automated control testing.",
+  "requestFramePermissions": []
+}
